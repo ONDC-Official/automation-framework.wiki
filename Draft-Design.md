@@ -100,9 +100,9 @@ Example: Validating the correct sequence of events of order fulfillment (e.g., p
 | Validation Layer                          |                                         |
 | Reporting Layer                           | NodeJS                                  |
 | DB                                        |                                         |
-|         Lookup Cache                      | Redis                                   |
-|         Transaction Cache                 | Redis                                   |
-|         Persistent Storage                | MongoDB, Cassandra, YugaByte PostgreSQL |
+|         * Lookup Cache                      | Redis                                   |
+|         * Transaction Cache                 | Redis                                   |
+|         * Persistent Storage                | MongoDB, Cassandra, YugaByte PostgreSQL |
 | Logger Service                            | Winston (Module) Graffana               |
 | 3P Integration                            |                                         |
-|       Map Services                        | MMI                                     |
+|      *  Map Services                        | MMI                                     |
