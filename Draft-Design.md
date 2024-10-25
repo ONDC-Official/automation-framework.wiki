@@ -80,3 +80,29 @@ Example: Validating the correct sequence of events of order fulfillment (e.g., p
 **Holistic Flow Validation:** Ensures that the entire API workflow follows the correct order, catching errors like sending a delivery update before the item is shipped, variants, customizations, etc.
 **Final Reporting:** A detailed report will be generated post-validation, including success/failure logs, error messages, and identified discrepancies for each validation level.
 
+### Validation Summary
+|      Layer      |                          Validation Type                          |    Level   |                             Validation Focus                            |   |
+|:---------------:|:-----------------------------------------------------------------:|:----------:|:-----------------------------------------------------------------------:|---|
+| API Layer       | Beckn Schema, Enums & Header Verification                         | Level-0    | Validates schema structure, enums and headers.                          |   |
+|                 | Required Attributes & Contextual Validations                      | Level-1    | Ensures presence of mandatory fields and correct context.               |   |
+|                 | Exceptional Validations due to ACK & NACK based on business logic | Level - 1A | To support existing use cases and any exceptional business requirements |   |
+| Mock Layer      | Basic Business Logic Validation                                   | Level-2    | Validates basic rules like order flow and item existence.               |   |
+| Reporting Layer | Comprehensive Business Logic & Holistic Flow Validation           | Level-3    | Conducts detailed business flow checks and generates a final report.    |   |
+
+## Tech Stack Summary
+
+| Frontend UI (Tool + Back Office Frontend) | React JS                                |
+|-------------------------------------------|-----------------------------------------|
+| API Layer                                 | Node JS                                 |
+| Mock Layer                                | NodeJS                                  |
+| Protocol layer                            |  NodeJS                                 |
+| Mock Layer                                |                                         |
+| Validation Layer                          |                                         |
+| Reporting Layer                           | NodeJS                                  |
+| DB                                        |                                         |
+|         Lookup Cache                      | Redis                                   |
+|         Transaction Cache                 | Redis                                   |
+|         Persistent Storage                | MongoDB, Cassandra, YugaByte PostgreSQL |
+| Logger Service                            | Winston (Module) Graffana               |
+| 3P Integration                            |                                         |
+|       Map Services                        | MMI                                     |
