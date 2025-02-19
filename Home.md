@@ -7,6 +7,9 @@ This application is specifically intended to handle the Beckn Protocol, which is
 Through the use of automated processes, self-serve functionality and sophisticated scenario development capabilities in Protocol Workbench, enterprises can effectively connect with the ONDC ecosystem while increasing productivity and ensuring reliable protocol implementations.
 
 # Scope
+* Provide a modular and extensible framework for protocol simulation.
+* Provide a Self Serve tool to test & validate protocol implementation
+* Ensure/Assure accurate implementation of the protocol to reinforce interoperatability and standard implementation by NPs
 
 # Feature List
 
